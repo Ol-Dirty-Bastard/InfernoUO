@@ -20,6 +20,8 @@
 
 ## Разделы
 
+- [Исправление курсора в окнах ассистента Windows — 30 ноября](Update-2026.11.30.md)
+
 - [Установка на Windows](Installation-Windows.md)
 - [Установка на macOS](Installation-macOS.md)
 - [Настройка интерфейса, макросов и агентов](Settings.md)
