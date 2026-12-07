@@ -14,8 +14,13 @@
 
 ## Wiki
 
-**[Установка и настройка](docs/wiki/Home.md)** · [Windows](docs/wiki/Installation-Windows.md) · [macOS](docs/wiki/Installation-macOS.md) · [Макросы и интерфейс](docs/wiki/Settings.md) · [Обновления и резервные копии](docs/wiki/Updates-and-backups.md) · [Диагностика](docs/wiki/Troubleshooting.md).
+**[Установка и настройка](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Home)** · [Windows](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Installation-Windows) · [macOS](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Installation-macOS) · [Макросы и интерфейс](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Settings) · [Обновления и резервные копии](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Updates-and-backups) · [Диагностика](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Troubleshooting).
 
 Mac-пакеты пока не имеют подписи Developer ID и нотарификации; диагностика включена в архив.
 
 Личные настройки и аккаунты не входят в публичную раздачу.
+## Голосовая связь (Windows)
+
+[Настройка голоса](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Voice-chat) · [Обновление 8 декабря 2026](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Update-2026.12.08).
+
+Голос рядом с персонажем: 12 тайлов, разговор по удержанию клавиши, выбор микрофона и отдельная громкость. Для macOS голос пока не выпущен.
