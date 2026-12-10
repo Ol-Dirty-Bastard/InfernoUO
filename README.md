@@ -36,3 +36,8 @@ Mac-пакеты пока не имеют подписи Developer ID и нот�
 ## Баланс игры и голоса — Windows
 
 Раздельная громкость общего голоса и канала, индивидуальные уровни участников и настраиваемое приглушение игровых звуков во время речи. [Изменения 2026.12.10-r1](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Update-2026.12.10-r1) · [Настройка](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Voice-chat).
+
+
+## Перенос между профилями — Windows
+
+Четыре режима переноса, включая текущие позиции окон, с резервными копиями. [Инструкция](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Profile-transfer) · [Обновление 2026.12.10-r2](https://github.com/Ol-Dirty-Bastard/InfernoUO/wiki/Update-2026.12.10-r2).
